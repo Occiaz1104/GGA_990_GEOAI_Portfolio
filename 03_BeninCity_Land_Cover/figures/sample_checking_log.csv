@@ -1,0 +1,101 @@
+sid,worldcover_label,checked_label,status
+11,Water,Grass/Crop,corrected
+29,Water,Water,confirmed
+58,Water,Water,confirmed
+73,Water,Water,confirmed
+78,Water,Water,confirmed
+106,Water,Water,confirmed
+122,Water,Water,confirmed
+123,Water,Water,confirmed
+127,Water,Water,confirmed
+147,Water,Water,confirmed
+167,Water,Water,confirmed
+176,Water,Water,confirmed
+185,Water,Water,confirmed
+189,Water,Water,confirmed
+213,Water,-,removed
+220,Water,Water,confirmed
+242,Water,Bare soil,corrected
+266,Water,-,removed
+275,Water,Water,confirmed
+299,Water,Water,confirmed
+311,Built-up,Built-up,confirmed
+329,Built-up,Built-up,confirmed
+358,Built-up,Built-up,confirmed
+373,Built-up,Built-up,confirmed
+378,Built-up,Bare soil,corrected
+406,Built-up,Bare soil,corrected
+422,Built-up,Built-up,confirmed
+423,Built-up,Built-up,confirmed
+427,Built-up,Built-up,confirmed
+447,Built-up,Built-up,confirmed
+467,Built-up,Bare soil,corrected
+476,Built-up,Grass/Crop,corrected
+485,Built-up,Built-up,confirmed
+489,Built-up,Bare soil,corrected
+513,Built-up,Built-up,confirmed
+520,Built-up,Grass/Crop,corrected
+542,Built-up,Built-up,confirmed
+566,Built-up,Built-up,confirmed
+575,Built-up,Built-up,confirmed
+599,Built-up,Grass/Crop,corrected
+611,Trees,Grass/Crop,corrected
+629,Trees,Bare soil,corrected
+658,Trees,Built-up,corrected
+673,Trees,Grass/Crop,corrected
+678,Trees,Grass/Crop,corrected
+706,Trees,Grass/Crop,corrected
+722,Trees,Grass/Crop,corrected
+723,Trees,Trees,confirmed
+727,Trees,Grass/Crop,corrected
+747,Trees,Built-up,corrected
+767,Trees,Grass/Crop,corrected
+776,Trees,Grass/Crop,corrected
+785,Trees,Grass/Crop,corrected
+789,Trees,Built-up,corrected
+813,Trees,Grass/Crop,corrected
+820,Trees,Bare soil,corrected
+842,Trees,Grass/Crop,corrected
+866,Trees,Grass/Crop,corrected
+875,Trees,Bare soil,corrected
+899,Trees,Grass/Crop,corrected
+911,Grass/Crop,Grass/Crop,confirmed
+929,Grass/Crop,Grass/Crop,confirmed
+958,Grass/Crop,Grass/Crop,confirmed
+973,Grass/Crop,Bare soil,corrected
+978,Grass/Crop,Grass/Crop,confirmed
+1006,Grass/Crop,Grass/Crop,confirmed
+1022,Grass/Crop,Bare soil,corrected
+1023,Grass/Crop,Grass/Crop,confirmed
+1027,Grass/Crop,Bare soil,corrected
+1047,Grass/Crop,Grass/Crop,confirmed
+1067,Grass/Crop,Grass/Crop,confirmed
+1076,Grass/Crop,Grass/Crop,confirmed
+1085,Grass/Crop,Grass/Crop,confirmed
+1089,Grass/Crop,Built-up,corrected
+1113,Grass/Crop,Grass/Crop,confirmed
+1120,Grass/Crop,Grass/Crop,confirmed
+1142,Grass/Crop,Grass/Crop,confirmed
+1166,Grass/Crop,-,removed
+1175,Grass/Crop,Grass/Crop,confirmed
+1199,Grass/Crop,Grass/Crop,confirmed
+1211,Bare soil,Grass/Crop,corrected
+1229,Bare soil,-,removed
+1258,Bare soil,Grass/Crop,corrected
+1273,Bare soil,Bare soil,confirmed
+1278,Bare soil,Bare soil,confirmed
+1306,Bare soil,Bare soil,confirmed
+1322,Bare soil,Bare soil,confirmed
+1323,Bare soil,Bare soil,confirmed
+1327,Bare soil,Bare soil,confirmed
+1347,Bare soil,-,removed
+1367,Bare soil,Bare soil,confirmed
+1376,Bare soil,Bare soil,confirmed
+1385,Bare soil,Bare soil,confirmed
+1389,Bare soil,Bare soil,confirmed
+1413,Bare soil,Bare soil,confirmed
+1420,Bare soil,Bare soil,confirmed
+1442,Bare soil,Bare soil,confirmed
+1466,Bare soil,Bare soil,confirmed
+1475,Bare soil,-,removed
+1499,Bare soil,-,removed
